@@ -2,7 +2,7 @@
 layout: basic
 ---
 {% assign ui = site.data.ui[page.lang] %}
-{% if page.example %}<gcds-notice notice-role="info" notice-title="{{ ui.example }}"></gcds-notice>{% endif %}
+{% if page.example %}<gcds-notice notice-role="info" notice-title="{{ ui.example }}" notice-title-tag="h2"><p>{% if page.lang == "fr" %}Remplacez cet exemple par les détails de votre activité avant de la publier.{% else %}Replace this example with your activity details before announcing it.{% endif %}</p></gcds-notice>{% endif %}
 <dl class="event-details">
   <dt>Date</dt><dd><time datetime="{{ page.starts_at }}">{{ page.starts_at | date: '%Y-%m-%d %H:%M' }}</time> – <time datetime="{{ page.ends_at }}">{{ page.ends_at | date: '%H:%M' }}</time></dd>
   <dt>{{ ui.timezone }}</dt><dd>{{ page.timezone }}</dd>
