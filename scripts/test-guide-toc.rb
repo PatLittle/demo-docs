@@ -51,7 +51,7 @@ check(harness.guide_toc(french) == items, 'French TOCs did not produce the same 
 
 # Actual imported sources include two top-level sections per chapter and deep TOCs.
 %w[en fr].each do |lang|
-  raw = File.read("#{lang}/guide/upload-data.md").split(/^---\s*$\n?/, 3).last
+  raw = File.read("content/#{lang}/guide/upload-data.md").split(/^---\s*$\n?/, 3).last
   items = harness.guide_toc(raw)
   check(items.size == 2 && items.all? { |i| !i['children'].empty? }, "#{lang}: actual guide section TOCs are incomplete")
 end

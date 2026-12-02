@@ -1,0 +1,2 @@
+# Netlify serves at a domain root; GitHub Pages retains /demo-docs/.
+baseurl: ""

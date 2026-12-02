@@ -9,6 +9,12 @@ nav_order: 2
 top_nav: true
 ---
 
+## Utiliser l’éditeur de contenu
+
+[Ouvrir Decap CMS]({{ '/admin/' | relative_url }}). Connectez-vous avec GitHub après la configuration du fournisseur d’authentification Netlify. Choisissez un type de page et modifiez les versions EN et FR côte à côte. Complétez les deux versions avant d’enregistrer. Enregistrez un brouillon, demandez une révision et publiez après la réussite des contrôles. La publication fusionne le contenu dans `main`.
+
+L’éditeur préserve les identifiants de langue et les liens entre traductions, et met à jour la date de modification. Les chapitres utilisent le mode Markdown pour préserver les ancres; les autres pages offrent aussi le texte enrichi. Utilisez **Site image / Image du site** pour insérer une image portable. La modification dans GitHub reste disponible ci-dessous.
+
 ## Modifier une page dans votre navigateur
 
 1. Ouvrez la page à modifier et sélectionnez **Modifier cette page sur GitHub**, au bas de la page.
@@ -25,19 +31,19 @@ Une demande de tirage (*pull request*) est une proposition de modification que v
 
 | Contenu | Anglais | Français |
 | --- | --- | --- |
-| Compte | `en/guide/your-account.md` | `fr/guide/your-account.md` |
-| Publication proactive | `en/guide/proactive-publication.md` | `fr/guide/proactive-publication.md` |
-| Téléversement de données | `en/guide/upload-data.md` | `fr/guide/upload-data.md` |
-| Exemple d’événement | `en/events/authoring-workshop.md` | `fr/events/authoring-workshop.md` |
+| Compte | `content/en/guide/your-account.md` | `content/fr/guide/your-account.md` |
+| Publication proactive | `content/en/guide/proactive-publication.md` | `content/fr/guide/proactive-publication.md` |
+| Téléversement de données | `content/en/guide/upload-data.md` | `content/fr/guide/upload-data.md` |
+| Exemple d’événement | `content/en/events/authoring-workshop.md` | `content/fr/events/authoring-workshop.md` |
 
 Le lien **English / Français** mène à la version correspondante de la page.
 
 ## Ajouter une page
 
 1. Dans le dépôt, ouvrez `templates/fr/` et choisissez `basic.md`, `section.md`, `documentation.md` ou `event.md`. Copiez son contenu.
-2. Dans `fr/`, sélectionnez **Add file → Create new file**, choisissez un nom court comme `contact.md`, puis collez le modèle.
+2. Dans `content/fr/`, sélectionnez **Add file → Create new file**, choisissez un nom court comme `contact.md`, puis collez le modèle.
 3. Remplacez le titre, la description et le texte. Attribuez une valeur unique à `translation_key`, par exemple `contact`.
-4. Créez le fichier correspondant dans `en/` à partir du modèle anglais. Conservez le même `translation_key`; utilisez `lang: en` et du contenu anglais.
+4. Créez le fichier correspondant dans `content/en/` à partir du modèle anglais. Conservez le même `translation_key`; utilisez `lang: en` et du contenu anglais.
 5. Proposez les deux fichiers dans la même demande de tirage. Chaque page publiée doit exister en anglais et en français.
 
 ### Choisir une mise en page

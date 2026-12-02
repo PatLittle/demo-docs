@@ -16,7 +16,7 @@ SOURCES = ['your-account', 'proactive-publication', 'upload-data']
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--overwrite', action='store_true')
 args = parser.parse_args()
-if any((ROOT / 'en/guide' / (slug + '.md')).exists() for slug in SOURCES) and not args.overwrite:
+if any((ROOT / 'content/en/guide' / (slug + '.md')).exists() for slug in SOURCES) and not args.overwrite:
     raise SystemExit('Import would replace edited guides. Use --overwrite only after reviewing your changes.')
 
 def fetch(url):
@@ -95,7 +95,7 @@ for p in pages:
         title = {'your-account': 'Votre compte', 'proactive-publication': 'Publication proactive', 'upload-data': 'Téléversement de données et de renseignements ouverts'}[p['slug']]
     desc = p['body'].select_one('p').get_text(' ', strip=True)
     meta = dict(layout='documentation', lang=p['lang'], translation_key=p['slug'], title=title, description=desc, section='registry', nav_order=p['order'], source_url=p['url'], imported='2026-12-02', updated='2026-12-02')
-    target = ROOT / p['lang'] / 'guide' / (p['slug'] + '.md')
+    target = ROOT / 'content' / p['lang'] / 'guide' / (p['slug'] + '.md')
     target.write_text('---\n' + yaml.safe_dump(meta, allow_unicode=True, sort_keys=False) + '---\n\n' + md + '\n')
     manifest['sources'].append(dict(url=p['url'], path=str(target.relative_to(ROOT)), title=title))
     print(target.relative_to(ROOT), len(md), 'characters')

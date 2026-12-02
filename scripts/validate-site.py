@@ -11,7 +11,9 @@ import json
 parser = argparse.ArgumentParser()
 parser.add_argument('--site', default='_site')
 parser.add_argument('--baseurl', default='/demo-docs')
+parser.add_argument('--origin', default='https://patlittle.github.io')
 a = parser.parse_args()
+origin = a.origin.rstrip('/')
 root = Path(a.site).resolve()
 base = a.baseurl.rstrip('/')
 errors = []
@@ -34,8 +36,8 @@ class Document(HTMLParser):
         if tag == 'img' and not attrs.get('alt'): errors.append(f'{self.path}: missing image alt text')
 
 def resolve(ref, source):
-    target = urlsplit(urljoin('https://patlittle.github.io' + base + '/' + source.relative_to(root).as_posix(), ref))
-    if target.scheme not in ('http','https') or target.netloc != 'patlittle.github.io': return None, None
+    target = urlsplit(urljoin(origin + base + '/' + source.relative_to(root).as_posix(), ref))
+    if target.scheme not in ('http','https') or target.netloc != urlsplit(origin).netloc: return None, None
     path = unquote(target.path)
     if base and not (path == base or path.startswith(base + '/')):
         errors.append(f'{source.relative_to(root)}: URL escapes baseurl: {ref}')

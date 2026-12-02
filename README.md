@@ -6,14 +6,14 @@ A Jekyll website for teammates to maintain how-to content in GitHub without inst
 
 ## For content editors / Pour les rédacteurs
 
-- [English editing guide](en/editing.md)
-- [Guide de rédaction français](fr/editing.md)
+- [English editing guide](content/en/editing.md)
+- [Guide de rédaction français](content/fr/editing.md)
 - [Copyable English starter files](templates/en/)
 - [Modèles français à copier](templates/fr/)
 
-Edit ordinary Markdown in `en/` and `fr/`. A shared `translation_key` pairs the two versions and generates the page language switch and `hreflang` metadata. Cards and guide chapter order are generated from front matter. The nested sidebar reads the existing “On this page” and “In this section” TOCs (and their French equivalents) from each chapter automatically. The current chapter opens by default. On wide screens the sidebar stays in view and scrolls independently when necessary. Each page provides a GitHub edit link. Submit both languages in the same pull request; builds validate the content before publication.
+Edit ordinary Markdown in `content/en/` and `content/fr/`. A shared `translation_key` pairs the two versions and generates the page language switch and `hreflang` metadata. Cards and guide chapter order are generated from front matter. The nested sidebar reads the existing “On this page” and “In this section” TOCs (and their French equivalents) from each chapter automatically. The current chapter opens by default. On wide screens the sidebar stays in view and scrolls independently when necessary. Each page provides a GitHub edit link. Submit both languages in the same pull request; builds validate the content before publication.
 
-Les pages sont des fichiers Markdown dans `en/` et `fr/`. Un `translation_key` commun relie les versions. Les cartes et les menus sont générés à partir de l’en-tête YAML. Chaque page comprend un lien de modification dans GitHub. Proposez les deux langues dans la même demande de tirage.
+Les pages sont des fichiers Markdown dans `content/en/` et `content/fr/`. Un `translation_key` commun relie les versions. Les cartes et les menus sont générés à partir de l’en-tête YAML. Chaque page comprend un lien de modification dans GitHub. Proposez les deux langues dans la même demande de tirage.
 
 ## Initial content
 
@@ -58,3 +58,25 @@ python scripts/import-guides.py --overwrite
 ```
 
 Review the diff and both languages before committing. Source content attribution is documented in [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+
+
+## Decap CMS and Netlify
+
+Open `/admin/` on either host to use Decap CMS 3.18.0. Four collections cover basic pages, documentation, landing pages and events. EN and FR appear side by side and save together. The save hook enforces language IDs and the shared translation key, updates modification dates and rejects incomplete bilingual pages. The editorial workflow stores drafts in GitHub branches/pull requests before publishing to `main`.
+
+Editable pages are now in `content/en/` and `content/fr/`, the common parent required by Decap’s multiple-folder i18n support. `_plugins/content_urls.rb` preserves the original `/en/…` and `/fr/…` URLs. The Markdown remains usable in GitHub. The CMS loads a pinned npm distribution from the site, with its lazy-loaded chunks. Guide chapters use Markdown mode to preserve HTML anchors. Other page types offer rich text and Markdown.
+
+`netlify.toml` provides a build for Netlify at a domain root, with preview-specific canonical URLs. GitHub Pages continues to use `/demo-docs/`. Image links created by the media widget are adjusted during rendering so both hosting paths work.
+
+### One-time sign-in setup
+
+The GitHub backend uses Netlify’s OAuth authentication service. Editors need GitHub push access to `PatLittle/demo-docs`. No client secret belongs in this repository.
+
+1. Import this repository into Netlify as `patlittle-demo-docs` (or update `site_domain` in `admin/config.yml` if choosing another name).
+2. Create a GitHub OAuth application with callback `https://api.netlify.com/auth/done`.
+3. In that Netlify project, open **Project configuration → Security → OAuth → Install provider**. Choose GitHub and store the application's client ID and client secret there.
+4. Open `/admin/` and sign in with GitHub. The CMS requests `public_repo` access because this is a public repository.
+
+Until step 3 is complete, the editor login screen can load, but GitHub authentication and saving are not activated. Git Gateway is not used.
+
+Sources: [Decap GitHub backend](https://decapcms.org/docs/github-backend/), [Decap i18n](https://decapcms.org/docs/i18n/), [Netlify OAuth provider setup](https://docs.netlify.com/manage/security/secure-access-to-sites/oauth-provider-tokens/).

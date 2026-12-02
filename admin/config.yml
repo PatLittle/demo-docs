@@ -1,0 +1,407 @@
+backend:
+  name: github
+  repo: PatLittle/demo-docs
+  branch: main
+  auth_scope: public_repo
+publish_mode: editorial_workflow
+media_folder: assets/images/uploads
+public_folder: /assets/images/uploads
+site_url: https://patlittle.github.io/demo-docs
+display_url: https://patlittle.github.io/demo-docs
+site_domain: patlittle-demo-docs.netlify.app
+locale: en
+i18n:
+  structure: multiple_folders
+  locales:
+  - en
+  - fr
+  default_locale: en
+collections:
+- name: guides
+  label: Guide chapters / Chapitres
+  folder: content
+  path: guide/{{slug}}
+  create: true
+  delete: false
+  format: yaml-frontmatter
+  extension: md
+  identifier_field: translation_key
+  slug: '{{fields.translation_key}}'
+  i18n: true
+  filter:
+    field: layout
+    value: documentation
+  summary: '{{title}}'
+  media_folder: /assets/images/uploads
+  public_folder: /assets/images/uploads
+  fields:
+  - name: layout
+    label: Page type
+    widget: hidden
+    i18n: duplicate
+    default: documentation
+  - name: lang
+    label: Language
+    widget: hidden
+    i18n: true
+    default: en
+  - name: translation_key
+    label: Page ID / Identifiant
+    widget: string
+    i18n: duplicate
+    hint: A unique stable ID shared by EN and FR, e.g. preparing-data. Keep it unchanged
+      for existing pages.
+    pattern:
+    - ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    - Use lowercase letters, numbers and hyphens.
+  - name: title
+    label: Title / Titre
+    widget: string
+    i18n: true
+  - name: description
+    label: Description
+    widget: text
+    i18n: true
+  - name: updated
+    label: Date modified / Date de modification
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: YYYY-MM-DD
+    time_format: false
+  - name: section
+    label: Parent section / Section parente
+    widget: string
+    i18n: duplicate
+    required: false
+    hint: home, registry, events, or another landing page’s child_section.
+  - name: nav_order
+    label: Navigation order / Ordre
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 5
+    required: false
+  - name: top_nav
+    label: Show in top navigation / Menu principal
+    widget: boolean
+    i18n: duplicate
+    default: false
+    required: false
+  - name: nav_title
+    label: Short navigation label / Libellé court
+    widget: string
+    i18n: true
+    required: false
+  - name: source_url
+    label: Original source / Source originale
+    widget: string
+    i18n: true
+    required: false
+  - name: imported
+    label: Import date / Date d’importation
+    widget: datetime
+    i18n: true
+    required: false
+    format: YYYY-MM-DD
+    date_format: YYYY-MM-DD
+    time_format: false
+  - name: body
+    label: Content / Contenu
+    widget: markdown
+    i18n: true
+    modes:
+    - raw
+    hint: Keep section anchors and TOC links when editing guide chapters. / Conservez
+      les ancres et les liens des tables des matières.
+- name: pages
+  label: Basic pages / Pages simples
+  folder: content
+  path: '{{slug}}'
+  create: true
+  delete: false
+  format: yaml-frontmatter
+  extension: md
+  identifier_field: translation_key
+  slug: '{{fields.translation_key}}'
+  i18n: true
+  filter:
+    field: layout
+    value: basic
+  summary: '{{title}}'
+  media_folder: /assets/images/uploads
+  public_folder: /assets/images/uploads
+  fields:
+  - name: layout
+    label: Page type
+    widget: hidden
+    i18n: duplicate
+    default: basic
+  - name: lang
+    label: Language
+    widget: hidden
+    i18n: true
+    default: en
+  - name: translation_key
+    label: Page ID / Identifiant
+    widget: string
+    i18n: duplicate
+    hint: A unique stable ID shared by EN and FR, e.g. preparing-data. Keep it unchanged
+      for existing pages.
+    pattern:
+    - ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    - Use lowercase letters, numbers and hyphens.
+  - name: title
+    label: Title / Titre
+    widget: string
+    i18n: true
+  - name: description
+    label: Description
+    widget: text
+    i18n: true
+  - name: updated
+    label: Date modified / Date de modification
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: YYYY-MM-DD
+    time_format: false
+  - name: section
+    label: Parent section / Section parente
+    widget: string
+    i18n: duplicate
+    required: false
+    hint: home, registry, events, or another landing page’s child_section.
+  - name: nav_order
+    label: Navigation order / Ordre
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 5
+    required: false
+  - name: top_nav
+    label: Show in top navigation / Menu principal
+    widget: boolean
+    i18n: duplicate
+    default: false
+    required: false
+  - name: nav_title
+    label: Short navigation label / Libellé court
+    widget: string
+    i18n: true
+    required: false
+  - name: body
+    label: Content / Contenu
+    widget: markdown
+    i18n: true
+    modes:
+    - rich_text
+    - raw
+    hint: Keep section anchors and TOC links when editing guide chapters. / Conservez
+      les ancres et les liens des tables des matières.
+- name: sections
+  label: Landing pages / Pages de section
+  folder: content
+  path: '{{slug}}'
+  create: true
+  delete: false
+  format: yaml-frontmatter
+  extension: md
+  identifier_field: translation_key
+  slug: '{{fields.translation_key}}'
+  i18n: true
+  filter:
+    field: layout
+    value: section
+  summary: '{{title}}'
+  media_folder: /assets/images/uploads
+  public_folder: /assets/images/uploads
+  fields:
+  - name: layout
+    label: Page type
+    widget: hidden
+    i18n: duplicate
+    default: section
+  - name: lang
+    label: Language
+    widget: hidden
+    i18n: true
+    default: en
+  - name: translation_key
+    label: Page ID / Identifiant
+    widget: string
+    i18n: duplicate
+    hint: A unique stable ID shared by EN and FR, e.g. preparing-data. Keep it unchanged
+      for existing pages.
+    pattern:
+    - ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    - Use lowercase letters, numbers and hyphens.
+  - name: title
+    label: Title / Titre
+    widget: string
+    i18n: true
+  - name: description
+    label: Description
+    widget: text
+    i18n: true
+  - name: updated
+    label: Date modified / Date de modification
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: YYYY-MM-DD
+    time_format: false
+  - name: section
+    label: Parent section / Section parente
+    widget: string
+    i18n: duplicate
+    required: false
+    hint: home, registry, events, or another landing page’s child_section.
+  - name: nav_order
+    label: Navigation order / Ordre
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 5
+    required: false
+  - name: top_nav
+    label: Show in top navigation / Menu principal
+    widget: boolean
+    i18n: duplicate
+    default: false
+    required: false
+  - name: nav_title
+    label: Short navigation label / Libellé court
+    widget: string
+    i18n: true
+    required: false
+  - name: child_section
+    label: Child section ID / Identifiant de sous-section
+    widget: string
+    i18n: duplicate
+  - name: body
+    label: Content / Contenu
+    widget: markdown
+    i18n: true
+    modes:
+    - rich_text
+    - raw
+    hint: Keep section anchors and TOC links when editing guide chapters. / Conservez
+      les ancres et les liens des tables des matières.
+  nested:
+    depth: 2
+    subfolders: false
+- name: events
+  label: Events / Événements
+  folder: content
+  path: events/{{slug}}
+  create: true
+  delete: false
+  format: yaml-frontmatter
+  extension: md
+  identifier_field: translation_key
+  slug: '{{fields.translation_key}}'
+  i18n: true
+  filter:
+    field: layout
+    value: event
+  summary: '{{title}}'
+  media_folder: /assets/images/uploads
+  public_folder: /assets/images/uploads
+  fields:
+  - name: layout
+    label: Page type
+    widget: hidden
+    i18n: duplicate
+    default: event
+  - name: lang
+    label: Language
+    widget: hidden
+    i18n: true
+    default: en
+  - name: translation_key
+    label: Page ID / Identifiant
+    widget: string
+    i18n: duplicate
+    hint: A unique stable ID shared by EN and FR, e.g. preparing-data. Keep it unchanged
+      for existing pages.
+    pattern:
+    - ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    - Use lowercase letters, numbers and hyphens.
+  - name: title
+    label: Title / Titre
+    widget: string
+    i18n: true
+  - name: description
+    label: Description
+    widget: text
+    i18n: true
+  - name: updated
+    label: Date modified / Date de modification
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: YYYY-MM-DD
+    time_format: false
+  - name: section
+    label: Parent section / Section parente
+    widget: string
+    i18n: duplicate
+    required: false
+    hint: home, registry, events, or another landing page’s child_section.
+  - name: nav_order
+    label: Navigation order / Ordre
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 5
+    required: false
+  - name: top_nav
+    label: Show in top navigation / Menu principal
+    widget: boolean
+    i18n: duplicate
+    default: false
+    required: false
+  - name: nav_title
+    label: Short navigation label / Libellé court
+    widget: string
+    i18n: true
+    required: false
+  - name: starts_at
+    label: Starts / Début
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DDTHH:mm:ssZ
+  - name: ends_at
+    label: Ends / Fin
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DDTHH:mm:ssZ
+  - name: timezone
+    label: Time zone / Fuseau horaire
+    widget: string
+    i18n: duplicate
+    default: America/Toronto
+  - name: location
+    label: Location / Lieu
+    widget: string
+    i18n: true
+  - name: registration_url
+    label: Registration URL / Lien d’inscription
+    widget: string
+    i18n: true
+    required: false
+  - name: example
+    label: Fictional example / Exemple fictif
+    widget: boolean
+    i18n: duplicate
+    default: true
+  - name: body
+    label: Content / Contenu
+    widget: markdown
+    i18n: true
+    modes:
+    - rich_text
+    - raw
+    hint: Keep section anchors and TOC links when editing guide chapters. / Conservez
+      les ancres et les liens des tables des matières.

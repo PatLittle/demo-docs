@@ -23,6 +23,8 @@ exclude:
   - requirements-import.txt
   - source-manifest.json
   - tests
+  - netlify.toml
+  - _config_netlify.yml
 strict_front_matter: true
 defaults:
   - scope:

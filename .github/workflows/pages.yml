@@ -32,6 +32,7 @@ jobs:
         run: |
           bundle exec ruby scripts/validate-content.rb
           bundle exec ruby scripts/test-guide-toc.rb
+          node scripts/test-cms.cjs
       - name: Build Jekyll
         run: bundle exec jekyll build --trace
         env:

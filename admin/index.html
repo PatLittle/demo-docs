@@ -1,0 +1,20 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Content editor / Éditeur de contenu</title>
+  {% include favicon.html %}
+  <link href="{{ '/admin/config.yml' | relative_url }}" type="text/yaml" rel="cms-config-url">
+</head>
+<body>
+  <noscript>Enable JavaScript to use the content editor. / Activez JavaScript pour utiliser l’éditeur.</noscript>
+  <script>window.CMS_MANUAL_INIT = true; window.DEMO_DOCS_BASEURL = {{ site.baseurl | jsonify }};</script>
+  <script src="{{ '/assets/vendor/decap/decap-cms.js' | relative_url }}"></script>
+  <script src="{{ '/admin/editor.js' | relative_url }}"></script>
+</body>
+</html>

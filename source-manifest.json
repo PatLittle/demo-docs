@@ -3,32 +3,32 @@
   "sources": [
     {
       "url": "https://open.canada.ca/en/registry-operations-guide/your-account",
-      "path": "en/guide/your-account.md",
+      "path": "content/en/guide/your-account.md",
       "title": "Your account"
     },
     {
       "url": "https://open.canada.ca/fr/guide-operations-registre/ton-compte",
-      "path": "fr/guide/your-account.md",
+      "path": "content/fr/guide/your-account.md",
       "title": "Votre compte"
     },
     {
       "url": "https://open.canada.ca/en/registry-operations-guide/proactive-publication",
-      "path": "en/guide/proactive-publication.md",
+      "path": "content/en/guide/proactive-publication.md",
       "title": "Proactive publication"
     },
     {
       "url": "https://open.canada.ca/fr/guide-operations-registre/publication-proactive",
-      "path": "fr/guide/proactive-publication.md",
+      "path": "content/fr/guide/proactive-publication.md",
       "title": "Publication proactive"
     },
     {
       "url": "https://open.canada.ca/en/registry-operations-guide/upload-data",
-      "path": "en/guide/upload-data.md",
+      "path": "content/en/guide/upload-data.md",
       "title": "Uploading open data and information"
     },
     {
       "url": "https://open.canada.ca/fr/guide-operations-registre/telechargement-donnees",
-      "path": "fr/guide/upload-data.md",
+      "path": "content/fr/guide/upload-data.md",
       "title": "Téléversement de données et de renseignements ouverts"
     }
   ],

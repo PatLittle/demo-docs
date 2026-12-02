@@ -9,6 +9,12 @@ nav_order: 2
 top_nav: true
 ---
 
+## Use the content editor
+
+[Open Decap CMS]({{ '/admin/' | relative_url }}). Sign in with GitHub after the Netlify authentication provider has been connected. Select a page type, open a page and edit EN and FR side by side. Complete both versions before saving. Save a draft, request review and publish after the build checks pass. Publishing merges the content into `main`.
+
+The editor keeps language IDs and translation links aligned and updates the modification date. Guide chapters use Markdown mode to preserve their section anchors; other page types offer rich text and Markdown. Use **Site image / Image du site** to insert portable images. GitHub editing remains available below.
+
 ## Edit a page in your browser
 
 1. Open the page you want to change and select **Edit this page on GitHub** near the bottom.
@@ -25,19 +31,19 @@ A pull request is a proposed change. It lets your teammates review the content b
 
 | Content | English | French |
 | --- | --- | --- |
-| Account guide | `en/guide/your-account.md` | `fr/guide/your-account.md` |
-| Proactive publication | `en/guide/proactive-publication.md` | `fr/guide/proactive-publication.md` |
-| Uploading data | `en/guide/upload-data.md` | `fr/guide/upload-data.md` |
-| Event example | `en/events/authoring-workshop.md` | `fr/events/authoring-workshop.md` |
+| Account guide | `content/en/guide/your-account.md` | `content/fr/guide/your-account.md` |
+| Proactive publication | `content/en/guide/proactive-publication.md` | `content/fr/guide/proactive-publication.md` |
+| Uploading data | `content/en/guide/upload-data.md` | `content/fr/guide/upload-data.md` |
+| Event example | `content/en/events/authoring-workshop.md` | `content/fr/events/authoring-workshop.md` |
 
 The **Français / English** toggle links to the matching page, rather than the home page.
 
 ## Add a page
 
 1. In the repository, open `templates/en/` and choose `basic.md`, `section.md`, `documentation.md` or `event.md`. Copy its contents.
-2. In `en/`, use **Add file → Create new file**, choose a short filename such as `contact.md`, and paste the template.
+2. In `content/en/`, use **Add file → Create new file**, choose a short filename such as `contact.md`, and paste the template.
 3. Replace the example title, description and text. Give the page a unique `translation_key`, such as `contact`.
-4. Create the matching file in `fr/` using the French template. Keep the same `translation_key`; use `lang: fr` and French content.
+4. Create the matching file in `content/fr/` using the French template. Keep the same `translation_key`; use `lang: fr` and French content.
 5. Propose both files in one pull request. Every published page must have an English and French version.
 
 ### Choose a layout
