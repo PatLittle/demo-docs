@@ -15,7 +15,7 @@ Les pages sont des fichiers Markdown. Jekyll applique les mises en page communes
 
 ## Interface utilisateur conviviale avec aperçu en temps réel
 
-### Decap CMS 
+### [Decap CMS](https://patlittle-demo-docs.netlify.app/admin/)
 
 Decap fournit un éditeur Web avec des champs structurés, du texte enrichi et un aperçu en direct afin que les contributeurs non techniques puissent travailler en toute confiance.
 
