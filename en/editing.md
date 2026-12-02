@@ -70,6 +70,8 @@ nav_order: 5
 
 Use quotation marks around titles or descriptions that contain a colon. Keep `lang` as `en` or `fr`. Do not translate `translation_key` or `section`. Use ISO dates (`YYYY-MM-DD`); event times also include an offset, such as `2027-01-20T13:00:00-05:00`. Use an IANA time zone such as `America/Toronto`.
 
+The guide sidebar automatically reuses the **On this page** and **In this section** lists in your Markdown, including nested lists. Update those lists when adding or renaming sections; their links must point to the matching section anchors. There is no separate sidebar menu to edit.
+
 ## Markdown essentials
 
 ```markdown

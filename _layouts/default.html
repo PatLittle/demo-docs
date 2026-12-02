@@ -4,6 +4,7 @@
 {% assign peers = site.pages | where: 'translation_key', page.translation_key %}
 {% assign alternate = peers | where_exp: 'item', 'item.lang != page.lang' | first %}
 <head>
+  {% include favicon.html %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} — {{ ui.site | escape }}</title>

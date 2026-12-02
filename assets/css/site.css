@@ -22,7 +22,7 @@ a:focus-visible { outline: 3px solid #303fc3; outline-offset: 4px; }
 .prose pre { overflow-x: auto; padding: 1rem; background: #f3f5f7; }
 .prose blockquote { border-left: 4px solid #7b95af; margin-left: 0; padding-left: 1.25rem; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: 1.5rem; margin: 2rem 0; }
-.documentation { display: grid; grid-template-columns: 16rem minmax(0,1fr); gap: 2.5rem; }
+.documentation { display: grid; grid-template-columns: 20rem minmax(0,1fr); gap: 2.5rem; }
 .documentation aside { align-self: start; }
 .chapter-nav { border-top: 1px solid #c7cdd4; padding-top: 1.5rem; margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .page-meta { border-top: 1px solid #c7cdd4; padding-top: 1.5rem; margin-top: 3rem; font-size: .95rem; }
@@ -32,3 +32,8 @@ a:focus-visible { outline: 3px solid #303fc3; outline-offset: 4px; }
 [id] { scroll-margin-top: 1.5rem; }
 @media (max-width: 55rem) { .documentation { grid-template-columns: 1fr; } .site-nav nav { gap: .75rem 1rem; } .site-name { flex-basis: 100%; } }
 @media print { .demo-banner,.site-nav,aside,.chapter-nav,.page-meta a,gcds-header,gcds-footer { display: none; } .documentation { display: block; } }
+
+/* Keep long guide menus usable while the article scrolls. */
+.guide-sidebar { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior-y: contain; scrollbar-gutter: stable; }
+.guide-sidebar:focus-visible { outline: 3px solid #303fc3; outline-offset: 4px; }
+@media (max-width: 55rem) { .guide-sidebar { position: static; max-height: none; overflow: visible; } }

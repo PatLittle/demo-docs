@@ -11,7 +11,7 @@ A Jekyll website for teammates to maintain how-to content in GitHub without inst
 - [Copyable English starter files](templates/en/)
 - [Modèles français à copier](templates/fr/)
 
-Edit ordinary Markdown in `en/` and `fr/`. A shared `translation_key` pairs the two versions and generates the page language switch and `hreflang` metadata. Cards and guide navigation are generated from front matter. Each page provides a GitHub edit link. Submit both languages in the same pull request; builds validate the content before publication.
+Edit ordinary Markdown in `en/` and `fr/`. A shared `translation_key` pairs the two versions and generates the page language switch and `hreflang` metadata. Cards and guide chapter order are generated from front matter. The nested sidebar reads the existing “On this page” and “In this section” TOCs (and their French equivalents) from each chapter automatically. The current chapter opens by default. On wide screens the sidebar stays in view and scrolls independently when necessary. Each page provides a GitHub edit link. Submit both languages in the same pull request; builds validate the content before publication.
 
 Les pages sont des fichiers Markdown dans `en/` et `fr/`. Un `translation_key` commun relie les versions. Les cartes et les menus sont générés à partir de l’en-tête YAML. Chaque page comprend un lien de modification dans GitHub. Proposez les deux langues dans la même demande de tirage.
 
@@ -30,6 +30,7 @@ npm ci
 npm run assets
 bundle install
 bundle exec ruby scripts/validate-content.rb
+bundle exec ruby scripts/test-guide-toc.rb
 bundle exec jekyll build
 python scripts/validate-site.py
 bundle exec jekyll serve

@@ -3,10 +3,20 @@ layout: default
 ---
 {% assign ui = site.data.ui[page.lang] %}
 <div class="documentation">
-  <aside>
+  <aside class="guide-sidebar" tabindex="0" aria-label="{{ ui.nav }}">
     <gcds-side-nav label="{{ ui.nav }}">
       {% assign chapters = site.pages | where: 'lang', page.lang | where: 'section', page.section | sort: 'nav_order' %}
-      {% for item in chapters %}<gcds-nav-link href="{{ item.url | relative_url }}" {% if item.url == page.url %}current{% endif %}>{{ item.title }}</gcds-nav-link>{% endfor %}
+      {% for item in chapters %}
+        {% assign chapter_toc = item.content | guide_toc %}
+        {% if chapter_toc.size > 0 %}
+          <gcds-nav-group open-trigger="{{ item.title | escape }}" menu-label="{{ item.title | escape }}" {% if item.url == page.url %}open{% endif %}>
+            <gcds-nav-link href="{{ item.url | relative_url }}" {% if item.url == page.url %}current{% endif %}>{% if page.lang == 'fr' %}Vue d’ensemble{% else %}Overview{% endif %}</gcds-nav-link>
+            {% include guide-nav-items.html entries=chapter_toc chapter_url=item.url %}
+          </gcds-nav-group>
+        {% else %}
+          <gcds-nav-link href="{{ item.url | relative_url }}" {% if item.url == page.url %}current{% endif %}>{{ item.title | escape }}</gcds-nav-link>
+        {% endif %}
+      {% endfor %}
     </gcds-side-nav>
   </aside>
   <article>

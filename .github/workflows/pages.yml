@@ -29,7 +29,9 @@ jobs:
       - name: Install GC Design System and prepare assets
         run: npm ci && npm run assets
       - name: Validate bilingual content
-        run: bundle exec ruby scripts/validate-content.rb
+        run: |
+          bundle exec ruby scripts/validate-content.rb
+          bundle exec ruby scripts/test-guide-toc.rb
       - name: Build Jekyll
         run: bundle exec jekyll build --trace
         env:

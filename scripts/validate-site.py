@@ -3,6 +3,8 @@ from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
+import base64
+import struct
 import argparse
 import json
 
@@ -15,7 +17,7 @@ base = a.baseurl.rstrip('/')
 errors = []
 class Document(HTMLParser):
     def __init__(self, path):
-        super().__init__(); self.path = path; self.ids = set(); self.refs = []; self.alternates = {}; self.lang = None; self.header = None; self.h1 = 0; self.tags = set()
+        super().__init__(); self.path = path; self.ids = set(); self.refs = []; self.alternates = {}; self.lang = None; self.header = None; self.h1 = 0; self.tags = set(); self.icons = []
         self.feed(path.read_text())
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs); self.tags.add(tag)
@@ -23,6 +25,7 @@ class Document(HTMLParser):
             if attrs['id'] in self.ids: errors.append(f'{self.path}: duplicate id {attrs["id"]}')
             self.ids.add(attrs['id'])
         if tag == 'html': self.lang = attrs.get('lang')
+        if tag == 'link' and attrs.get('rel') == 'icon': self.icons.append(attrs.get('href', ''))
         if tag == 'h1' or tag == 'gcds-heading' and attrs.get('tag') == 'h1': self.h1 += 1
         if tag == 'gcds-header': self.header = attrs
         if tag == 'link' and attrs.get('rel') == 'alternate': self.alternates[attrs.get('hreflang')] = attrs.get('href')
@@ -45,6 +48,18 @@ def resolve(ref, source):
 docs = {p: Document(p) for p in root.rglob('*.html') if '/assets/' not in str(p)}
 localized = []
 for path, doc in docs.items():
+    try:
+        if len(doc.icons) != 1 or not doc.icons[0].startswith('data:image/vnd.microsoft.icon;base64,'):
+            raise ValueError('expected one inline ICO favicon')
+        icon = base64.b64decode(doc.icons[0].split(',', 1)[1], validate=True)
+        if struct.unpack('<HHH', icon[:6]) != (0, 1, 2):
+            raise ValueError('invalid ICO header')
+        for i in range(2):
+            width, height, _, _, _, _, length, offset = struct.unpack('<BBBBHHII', icon[6+i*16:22+i*16])
+            if width != height or width not in (16, 32) or offset + length > len(icon):
+                raise ValueError('invalid ICO image entry')
+    except (ValueError, struct.error) as error:
+        errors.append(f'{path}: {error}')
     if path.relative_to(root).parts[0] not in ('en','fr'): continue
     localized.append(doc)
     if doc.h1 != 1: errors.append(f'{path}: expected one H1, found {doc.h1}')
@@ -74,4 +89,4 @@ if len(localized) < 18: errors.append(f'Expected at least 18 localized pages, go
 if errors:
     print('\n'.join(sorted(set(errors))))
     raise SystemExit(1)
-print(f'Validated {len(docs)} pages ({len(localized)} localized): language pairs, components, internal links, images and anchors.')
+print(f'Validated {len(docs)} pages ({len(localized)} localized): language pairs, components, internal links, images, anchors and favicons.')

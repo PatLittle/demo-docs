@@ -1,0 +1,11 @@
+{% for entry in include.entries %}
+  {% assign entry_url = include.chapter_url | append: entry.href | relative_url %}
+  {% if entry.children.size > 0 %}
+    <gcds-nav-group open-trigger="{{ entry.title | escape }}" menu-label="{{ entry.title | escape }}">
+      <gcds-nav-link href="{{ entry_url }}">{{ entry.title | escape }}</gcds-nav-link>
+      {% include guide-nav-items.html entries=entry.children chapter_url=include.chapter_url %}
+    </gcds-nav-group>
+  {% else %}
+    <gcds-nav-link href="{{ entry_url }}">{{ entry.title | escape }}</gcds-nav-link>
+  {% endif %}
+{% endfor %}

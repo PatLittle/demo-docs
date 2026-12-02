@@ -70,6 +70,8 @@ nav_order: 5
 
 Utilisez des guillemets autour d’un titre ou d’une description contenant deux-points. Gardez `lang` à `en` ou `fr`. Ne traduisez pas `translation_key` ni `section`. Utilisez les dates ISO (`AAAA-MM-JJ`); les heures d’événement comprennent un décalage comme `2027-01-20T13:00:00-05:00`. Indiquez un fuseau IANA, par exemple `America/Toronto`.
 
+Le menu latéral reprend automatiquement les listes **Sur cette page** et **Dans cette section** de votre Markdown, y compris les listes imbriquées. Mettez-les à jour lorsque vous ajoutez ou renommez une section; les liens doivent mener aux ancres correspondantes. Aucun menu distinct n’est à modifier.
+
 ## Les bases de Markdown
 
 ```markdown
