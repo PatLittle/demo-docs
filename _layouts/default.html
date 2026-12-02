@@ -13,7 +13,7 @@
   {% for peer in peers %}<link rel="alternate" hreflang="{{ peer.lang }}" href="{{ peer.url | absolute_url }}">{% endfor %}
   <link rel="stylesheet" href="{{ '/assets/vendor/gcds/gcds.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/vendor/css-shortcuts/gcds-css-shortcuts.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script type="module" src="{{ '/assets/vendor/gcds/gcds.esm.js' | relative_url }}"></script>
 </head>
 <body>
