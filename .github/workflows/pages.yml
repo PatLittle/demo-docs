@@ -31,6 +31,7 @@ jobs:
       - name: Validate bilingual content
         run: |
           bundle exec ruby scripts/validate-content.rb
+          bundle exec ruby scripts/test-content-validation.rb
           bundle exec ruby scripts/test-guide-toc.rb
           node scripts/test-cms.cjs
       - name: Build Jekyll

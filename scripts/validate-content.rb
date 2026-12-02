@@ -17,8 +17,8 @@ Dir.glob('content/{en,fr}/**/*.md').each do |path|
       errors << "#{path}: documentation needs section and nav_order" unless data['section'] && data['nav_order'].is_a?(Integer)
     elsif data['layout'] == 'event'
       %w[starts_at ends_at timezone location].each { |key| errors << "#{path}: event needs #{key}" if data[key].to_s.empty? }
-      start = Time.iso8601(data['starts_at'].to_s)
-      finish = Time.iso8601(data['ends_at'].to_s)
+      start = data['starts_at'].is_a?(Time) ? data['starts_at'] : Time.iso8601(data['starts_at'].to_s)
+      finish = data['ends_at'].is_a?(Time) ? data['ends_at'] : Time.iso8601(data['ends_at'].to_s)
       errors << "#{path}: event ends before it starts" unless finish > start
     end
     pairs[data['translation_key']] << [path, data]
