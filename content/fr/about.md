@@ -13,9 +13,9 @@ top_nav: null
 
 Les pages sont des fichiers Markdown. Jekyll applique les mises en page communes, et les composants du Système de design GC présentent la navigation et les éléments de page.
 
-\## Interface utilisateur conviviale avec aperçu en temps réel
+## Interface utilisateur conviviale avec aperçu en temps réel
 
-\### Decap CMS 
+### Decap CMS 
 
 Decap fournit un éditeur Web avec des champs structurés, du texte enrichi et un aperçu en direct afin que les contributeurs non techniques puissent travailler en toute confiance.
 
