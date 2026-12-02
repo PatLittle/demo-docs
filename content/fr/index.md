@@ -3,8 +3,12 @@ layout: section
 lang: fr
 translation_key: home
 title: Guide de publication du gouvernement ouvert
-description: Apprenez à publier et à gérer le contenu du Registre, et à maintenir
-  ce site en équipe.
+description: Apprenez à publier et à gérer le contenu du Registre, et à
+  maintenir ce site en équipe.
+updated: 2026-12-02
+section: null
+nav_order: null
+top_nav: null
 child_section: home
 ---
 
