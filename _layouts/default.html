@@ -25,7 +25,6 @@
     </gcds-breadcrumbs>
   </gcds-header>
   <div class="site-nav"><nav aria-label="{{ ui.site }}">
-    <a class="site-name" href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{{ ui.site }}</a>
     {% assign navigation = site.pages | where: 'lang', page.lang | where: 'top_nav', true | sort: 'nav_order' %}
     {% for item in navigation %}<a href="{{ item.url | relative_url }}" {% if item.url == page.url %}aria-current="page"{% endif %}>{{ item.nav_title | default: item.title }}</a>{% endfor %}
   </nav></div>
