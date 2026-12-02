@@ -1,0 +1,12 @@
+{
+  "name": "demo-docs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "assets": "node scripts/copy-assets.mjs"
+  },
+  "dependencies": {
+    "@gcds-core/components": "1.7.1",
+    "@gcds-core/css-shortcuts": "1.2.0"
+  }
+}

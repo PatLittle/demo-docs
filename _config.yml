@@ -1,0 +1,32 @@
+title: Open Government publishing guide
+title_fr: Guide de publication du gouvernement ouvert
+url: "https://patlittle.github.io"
+baseurl: "/demo-docs"
+repository: PatLittle/demo-docs
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+permalink: pretty
+exclude:
+  - node_modules
+  - vendor
+  - scripts
+  - templates
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE-CONTENT.md
+  - requirements-import.txt
+  - source-manifest.json
+  - tests
+strict_front_matter: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: basic
+      updated: "2026-12-02"

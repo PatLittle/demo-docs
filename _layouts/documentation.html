@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+<div class="documentation">
+  <aside>
+    <gcds-side-nav label="{{ ui.nav }}">
+      {% assign chapters = site.pages | where: 'lang', page.lang | where: 'section', page.section | sort: 'nav_order' %}
+      {% for item in chapters %}<gcds-nav-link href="{{ item.url | relative_url }}" {% if item.url == page.url %}current{% endif %}>{{ item.title }}</gcds-nav-link>{% endfor %}
+    </gcds-side-nav>
+  </aside>
+  <article>
+    <gcds-heading tag="h1">{{ page.title }}</gcds-heading>
+    <div class="prose">{{ content }}</div>
+    <nav class="chapter-nav" aria-label="{% if page.lang == 'fr' %}Pages du guide{% else %}Guide pages{% endif %}">
+    {% for item in chapters %}{% if item.url == page.url %}
+      {% unless forloop.first %}{% assign previous_index = forloop.index0 | minus: 1 %}{% assign previous = chapters[previous_index] %}<a rel="prev" href="{{ previous.url | relative_url }}">← {{ previous.title }}</a>{% endunless %}
+      {% unless forloop.last %}{% assign next_index = forloop.index0 | plus: 1 %}{% assign next = chapters[next_index] %}<a rel="next" href="{{ next.url | relative_url }}">{{ next.title }} →</a>{% endunless %}
+    {% endif %}{% endfor %}
+    </nav>
+  </article>
+</div>

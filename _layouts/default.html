@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+{% assign ui = site.data.ui[page.lang] %}
+{% assign peers = site.pages | where: 'translation_key', page.translation_key %}
+{% assign alternate = peers | where_exp: 'item', 'item.lang != page.lang' | first %}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} — {{ ui.site | escape }}</title>
+  <meta name="description" content="{{ page.description | default: ui.site | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% for peer in peers %}<link rel="alternate" hreflang="{{ peer.lang }}" href="{{ peer.url | absolute_url }}">{% endfor %}
+  <link rel="stylesheet" href="{{ '/assets/vendor/gcds/gcds.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/vendor/css-shortcuts/gcds-css-shortcuts.min.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script type="module" src="{{ '/assets/vendor/gcds/gcds.esm.js' | relative_url }}"></script>
+</head>
+<body>
+  <div class="demo-banner">{{ ui.demo }}</div>
+  <gcds-header lang-href="{{ alternate.url | relative_url }}" skip-to-href="#main-content">
+    <gcds-breadcrumbs slot="breadcrumb" hide-canada-link>
+      <gcds-breadcrumbs-item href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{{ ui.home }}</gcds-breadcrumbs-item>
+      {% if page.layout == 'documentation' %}<gcds-breadcrumbs-item href="{{ '/' | append: page.lang | append: '/guide/' | relative_url }}">{{ ui.guide }}</gcds-breadcrumbs-item>{% endif %}
+    </gcds-breadcrumbs>
+  </gcds-header>
+  <div class="site-nav"><nav aria-label="{{ ui.site }}">
+    <a class="site-name" href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{{ ui.site }}</a>
+    {% assign navigation = site.pages | where: 'lang', page.lang | where: 'top_nav', true | sort: 'nav_order' %}
+    {% for item in navigation %}<a href="{{ item.url | relative_url }}" {% if item.url == page.url %}aria-current="page"{% endif %}>{{ item.nav_title | default: item.title }}</a>{% endfor %}
+  </nav></div>
+  <gcds-container layout="page" tag="main" id="main-content">
+    {{ content }}
+    <div class="page-meta">
+      {% if page.source_url %}<p><a href="{{ page.source_url }}">{{ ui.source }}</a> · {{ ui.imported }} {{ page.imported }}</p>{% endif %}
+      <p><a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">{{ ui.edit }}</a></p>
+      <gcds-date-modified>{{ page.updated | date: '%Y-%m-%d' }}</gcds-date-modified>
+    </div>
+  </gcds-container>
+  <gcds-container layout="page"><p class="licence">{{ ui.licence }} <a href="{% if page.lang == 'fr' %}https://ouvert.canada.ca/fr/licence-du-gouvernement-ouvert-canada{% else %}https://open.canada.ca/en/open-government-licence-canada{% endif %}">{% if page.lang == 'fr' %}Licence{% else %}Licence{% endif %}</a></p></gcds-container>
+  <gcds-footer display="compact"></gcds-footer>
+</body>
+</html>

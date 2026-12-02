@@ -1,0 +1,36 @@
+en:
+  home: Home
+  site: Open Government publishing guide
+  demo: Demonstration site — reference content, not the live Registry.
+  guide: Registry operations guide
+  edit: Edit this page on GitHub
+  source: Original source
+  imported: Imported on
+  contents: On this page
+  nav: Guide navigation
+  editors: Editing this site
+  events: Events
+  about: About this demo
+  licence: Content adapted under the Open Government Licence – Canada.
+  timezone: Time zone
+  location: Location
+  registration: Register
+  example: Example event — no registration is open.
+fr:
+  home: Accueil
+  site: Guide de publication du gouvernement ouvert
+  demo: Site de démonstration — contenu de référence, et non le Registre en service.
+  guide: Guide des opérations du Registre
+  edit: Modifier cette page sur GitHub
+  source: Source originale
+  imported: Importé le
+  contents: Sur cette page
+  nav: Navigation du guide
+  editors: Modifier ce site
+  events: Événements
+  about: À propos de cette démonstration
+  licence: Contenu adapté selon la Licence du gouvernement ouvert – Canada.
+  timezone: Fuseau horaire
+  location: Lieu
+  registration: S’inscrire
+  example: Exemple d’événement — aucune inscription en cours.

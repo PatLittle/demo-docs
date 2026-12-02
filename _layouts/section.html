@@ -1,0 +1,11 @@
+---
+layout: basic
+---
+{{ content }}
+<h2>{% if page.lang == "fr" %}Sujets{% else %}Topics{% endif %}</h2>
+<div class="card-grid">
+{% assign children = site.pages | where: 'lang', page.lang | where: 'section', page.child_section | sort: 'nav_order' %}
+{% for item in children %}
+  <gcds-card card-title="{{ item.title | escape }}" href="{{ item.url | relative_url }}" description="{{ item.description | escape }}"></gcds-card>
+{% endfor %}
+</div>

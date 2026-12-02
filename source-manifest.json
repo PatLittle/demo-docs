@@ -1,0 +1,422 @@
+{
+  "imported": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://open.canada.ca/en/registry-operations-guide/your-account",
+      "path": "en/guide/your-account.md",
+      "title": "Your account"
+    },
+    {
+      "url": "https://open.canada.ca/fr/guide-operations-registre/ton-compte",
+      "path": "fr/guide/your-account.md",
+      "title": "Votre compte"
+    },
+    {
+      "url": "https://open.canada.ca/en/registry-operations-guide/proactive-publication",
+      "path": "en/guide/proactive-publication.md",
+      "title": "Proactive publication"
+    },
+    {
+      "url": "https://open.canada.ca/fr/guide-operations-registre/publication-proactive",
+      "path": "fr/guide/proactive-publication.md",
+      "title": "Publication proactive"
+    },
+    {
+      "url": "https://open.canada.ca/en/registry-operations-guide/upload-data",
+      "path": "en/guide/upload-data.md",
+      "title": "Uploading open data and information"
+    },
+    {
+      "url": "https://open.canada.ca/fr/guide-operations-registre/telechargement-donnees",
+      "path": "fr/guide/upload-data.md",
+      "title": "Téléversement de données et de renseignements ouverts"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/request-account.png",
+      "path": "assets/images/guide/en/request-account.png",
+      "sha256": "59476cd2bf8dd1b83f62892f777007bc858a9a68e2e064dfe4df0c2e13ca80a2"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/registry-term-of-use.png",
+      "path": "assets/images/guide/en/registry-term-of-use.png",
+      "sha256": "5316618e6cfa0ca83bb27baf73b8b19f395b0dba7813cbde88ac8b3c758960ec"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/registry-login.png",
+      "path": "assets/images/guide/en/registry-login.png",
+      "sha256": "295372dbcf04a5037820920f8af345fc4a14bdbe7d3ca312a09dfa54e7f5e3e9"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/registry-home.png",
+      "path": "assets/images/guide/en/registry-home.png",
+      "sha256": "684f051299b82568bb1a84454c553f19f7b4ce1f93ddc8dbf1693e314683a9c7"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/request-account.png",
+      "path": "assets/images/guide/fr/request-account.png",
+      "sha256": "329af73a9b1f77cbb3a03ac018901862ae6d0f4c66b1c0dc2e55dfd250a81e72"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/registry-term-of-use.png",
+      "path": "assets/images/guide/fr/registry-term-of-use.png",
+      "sha256": "dc80b04815e2296bf72efd72f1f7b947e79c3ed12daab94e33fcb0421abe801d"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/registry-login.png",
+      "path": "assets/images/guide/fr/registry-login.png",
+      "sha256": "a22f968fa91141ab5550a2937b6af269c20dea81290c1b54cc8bcb6d9af884a8"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/registry-home.png",
+      "path": "assets/images/guide/fr/registry-home.png",
+      "sha256": "9d5a2ce9d859f71b4762e6dd042c4c64d4eb0333cb3befc6bc6667d6a6a89d3c"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/registry-menu.png",
+      "path": "assets/images/guide/en/registry-menu.png",
+      "sha256": "e1f025cd5561c09513e9c77753c7d35f5d47759c016c02b84bf4a98fda3ce53c"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/create-single-record.png",
+      "path": "assets/images/guide/en/create-single-record.png",
+      "sha256": "8f1f3cac8119cb2bc47127c3379c59e4b20d257fd8e939e8273c0b4212e9993f"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/create-record.png",
+      "path": "assets/images/guide/en/create-record.png",
+      "sha256": "9f148e6ac1de5439d35500dd8ec9f04b903bc2d87b7b1c468f3d20f47037b415"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/que-for-validation.png",
+      "path": "assets/images/guide/en/que-for-validation.png",
+      "sha256": "b1c91ea6064d914df709d8f50a1b6326e397662b78c250ac15f00b62c0e69aee"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/access-template.png",
+      "path": "assets/images/guide/en/access-template.png",
+      "sha256": "637e7b3140252b2922cdc376cdafce5266ff948f83537bf9704a0482c030543f"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-excel.png",
+      "path": "assets/images/guide/en/template-excel.png",
+      "sha256": "96b9c4cade5e1c230bb41691a297663cad771e67db38817ee86fd8c46dad368f"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-save.png",
+      "path": "assets/images/guide/en/template-save.png",
+      "sha256": "297e3286307592c99a126b8ed2600b86b896c689047402023b23cb5c20894ec8"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-reference.png",
+      "path": "assets/images/guide/en/template-reference.png",
+      "sha256": "309f412594928751e690220f741d312adf5a08a1ba42cba94d96b23fad0ef5eb"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-empty.png",
+      "path": "assets/images/guide/en/template-empty.png",
+      "sha256": "954dfc646e90257889a265211dd5f22ece089d904660c3bc949931f6f9b7ebc7"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-upload.png",
+      "path": "assets/images/guide/en/template-upload.png",
+      "sha256": "d0f8bc806e49c009148323ca384fb0b2b36b9985a57cb474b6189aa2427669cd"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-upload-error.png",
+      "path": "assets/images/guide/en/template-upload-error.png",
+      "sha256": "a3279a9f1bb77be2486cbaa94efb25703292234cf4020f873fba9c46edee50f6"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-paste-options.png",
+      "path": "assets/images/guide/en/template-paste-options.png",
+      "sha256": "bbeffc5bf1448676975afce038162374982792bdfdba71df2a58b5f125494ca1"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/template-paste-special.png",
+      "path": "assets/images/guide/en/template-paste-special.png",
+      "sha256": "b2f843f66de7a71d3d794b62d30246634cd733d34c9f6cc8024c62d6b21803e3"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/delete-tab-pd.png",
+      "path": "assets/images/guide/en/delete-tab-pd.png",
+      "sha256": "eff4cc29f72705c507af804cb687b4c21fa98e8082eef1d05503438ec005b1f1"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/delete-ref-pd.png",
+      "path": "assets/images/guide/en/delete-ref-pd.png",
+      "sha256": "972b160c7ec34247d86f0b54af73274d3f97368a59c745fcc6e9c171b1f56920"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/delete-confirm-pd.png",
+      "path": "assets/images/guide/en/delete-confirm-pd.png",
+      "sha256": "63f6a2c0388bb1d5932c4ee06613e5bbd958fb3929b0ab5100d69bbf8300cb67"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/pd-preview.png",
+      "path": "assets/images/guide/en/pd-preview.png",
+      "sha256": "1827f66dff68593393e409d97c81b938fa2c1ee0fd284468870d44683c1f3356"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/create-dataset.png",
+      "path": "assets/images/guide/en/create-dataset.png",
+      "sha256": "315044887dc9ffca680785e9b870f1bbe0df1c7f56693b94948fa761e586434f"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/add-resource.png",
+      "path": "assets/images/guide/en/add-resource.png",
+      "sha256": "a07532d0fabc2e615112bd3468d635e5b7f20a4fcefe0bdd79690a1d47c2370e"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/resource-added.png",
+      "path": "assets/images/guide/en/resource-added.png",
+      "sha256": "82c01f2d6115b2e4deb652fe9762515542795916b2e8b4371cbce27b36d8bb8f"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/ready-to-publish.png",
+      "path": "assets/images/guide/en/ready-to-publish.png",
+      "sha256": "0c5b99e465a9f75965c64d56008f181f1d9f31d6e0e6d55cf681c54c8fc095f4"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/registry-menu.png",
+      "path": "assets/images/guide/fr/registry-menu.png",
+      "sha256": "cb251a515173db219e811c87c04b72aa2a60b843d4d0fa77c1649ecc7f2ce15c"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/create-single-record.png",
+      "path": "assets/images/guide/fr/create-single-record.png",
+      "sha256": "30a5df930be0c02233fb7b7d17d85a8c67b4d11dad3973ad5b3b1f07e211d97b"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/create-record.png",
+      "path": "assets/images/guide/fr/create-record.png",
+      "sha256": "934f931a0b2ef3ac2f54fb6423e39343a77947d4a80fe21910529087c4d6f579"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/que-for-validation.png",
+      "path": "assets/images/guide/fr/que-for-validation.png",
+      "sha256": "3cf234c1a591c50ab91887a6d205d58e76afd25a7474073613d93757d680c920"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/access-template.png",
+      "path": "assets/images/guide/fr/access-template.png",
+      "sha256": "2cc677ec088c52a32073846ed1a19c83c4defaab0ea7ba6640f293bf92db8703"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-excel.png",
+      "path": "assets/images/guide/fr/template-excel.png",
+      "sha256": "8ffbca8c727b8ee131ee9b4cff2e568ee9ca7aa1228a0abaa01c5ce11a651cde"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-save.png",
+      "path": "assets/images/guide/fr/template-save.png",
+      "sha256": "0d482c0511357330d3858d0002e1b14b83c8823b07586ac3aaa7ec0ecb910a35"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-reference.png",
+      "path": "assets/images/guide/fr/template-reference.png",
+      "sha256": "8171dacd2e731b1b591dbc2ce585d6434037ffcc7b15b712271783b404b11920"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-empty.png",
+      "path": "assets/images/guide/fr/template-empty.png",
+      "sha256": "57e4214e0ffa3957edba6e2e26cd34164d2df2d6d747a1b6c8a7f00dd0c256b8"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-upload.png",
+      "path": "assets/images/guide/fr/template-upload.png",
+      "sha256": "3d7eb75f0e98cb40897061c52cf978954e325e0049f29f2d2220b29b35da27ea"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-upload-error.png",
+      "path": "assets/images/guide/fr/template-upload-error.png",
+      "sha256": "6ec7499973c8ebb988c44587d49e8ca5550b44c1a85f7e9c81c9481c166f9de5"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-paste-options.png",
+      "path": "assets/images/guide/fr/template-paste-options.png",
+      "sha256": "082f8060d0aa63aa2afb7ae5ab8bb9f455f7311130e8587d500f6be8be74b1a3"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/template-paste-special.png",
+      "path": "assets/images/guide/fr/template-paste-special.png",
+      "sha256": "849ccd819aa9a360816d78141474d78df2d92655b970fda02dd4918220e501f2"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/delete-tab-pd.png",
+      "path": "assets/images/guide/fr/delete-tab-pd.png",
+      "sha256": "b116cf9cd9308bcb933e6c7f05d7d647d3d0d01ef03642587669a566f4d8bbbc"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/delete-ref-pd.png",
+      "path": "assets/images/guide/fr/delete-ref-pd.png",
+      "sha256": "1ea798bf292c2576252158f5104c17d735214a212ceb6d62f3f04cf00ab424e1"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/delete-confirm-pd.png",
+      "path": "assets/images/guide/fr/delete-confirm-pd.png",
+      "sha256": "e4f4b8ed58b63d518bfa5b64a8954bec840cdf7c2caa8729d4ff38463428af26"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/pd-preview.png",
+      "path": "assets/images/guide/fr/pd-preview.png",
+      "sha256": "d235592b9d55823439211cf325b2735de8096dd930a66aba500d1c6f55e90cb9"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/create-dataset.png",
+      "path": "assets/images/guide/fr/create-dataset.png",
+      "sha256": "f42820c4e283025b9518cc2157655493cd5e75af64e6a32cbb778788933295ce"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/add-resource.png",
+      "path": "assets/images/guide/fr/add-resource.png",
+      "sha256": "489089e30b4f2b4f46f23846988ccafb1c335d521fdc907997212b1fcac3f190"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/resource-added.png",
+      "path": "assets/images/guide/fr/resource-added.png",
+      "sha256": "cfeade0e228a9230b2c1a5a9f5a0a2509639bee27e2249b28978280de24e9cbd"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/ready-to-publish.png",
+      "path": "assets/images/guide/fr/ready-to-publish.png",
+      "sha256": "4fc55c4db84a8ad9ed71b62c6ef5ceb552bf758377c7caea80dbd0bac35a780e"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/registry-home-data.png",
+      "path": "assets/images/guide/en/registry-home-data.png",
+      "sha256": "66d2879e4f67245810a803b9e7bee81ef736c41dce28fb3056ff4b905e4bcddc"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/create-dataset-metadata.png",
+      "path": "assets/images/guide/en/create-dataset-metadata.png",
+      "sha256": "c4cc83dde43138291ca5e6b79b0533da25d87351a0c7ac89140ff97f56ea5bac"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-add-resource.png",
+      "path": "assets/images/guide/en/data-add-resource.png",
+      "sha256": "5a3ce20f5fb6eaceff51e24a0da5991f60091259bf3ab3f01fc2f1c74815e0c4"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-unknown.png",
+      "path": "assets/images/guide/en/data-unknown.png",
+      "sha256": "2118d718ff436d9464c36b1f66610faaa12ee2829abb8c5b8ed420eac7063026"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-valid.png",
+      "path": "assets/images/guide/en/data-valid.png",
+      "sha256": "b998718cc712e4544e8b1006125b889a4e2eb3cb26ea8bde5a2bc1bc69db9716"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-valid-report.png",
+      "path": "assets/images/guide/en/data-valid-report.png",
+      "sha256": "f97215e9bca3ae91c3f88fffd0efaddde98958dc08bbcbcc4fcf45dc67bbad99"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-invalid.png",
+      "path": "assets/images/guide/en/data-invalid.png",
+      "sha256": "53e4b256e56906ef6cee1ae1aa40e80a00b34cf6d4604a87927f154906fffffd"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/data-invalid-report.png",
+      "path": "assets/images/guide/en/data-invalid-report.png",
+      "sha256": "43b783cc016986daa338cf8e4403a6d9462843f7a8ed9acc935e8ea8e6e9db12"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/related-item.png",
+      "path": "assets/images/guide/en/related-item.png",
+      "sha256": "7b1bece8b3b1746f7df90fcbca068f6cb861b22db571114791ff832f2f6da8c8"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/edit-dataset.png",
+      "path": "assets/images/guide/en/edit-dataset.png",
+      "sha256": "9f80181d69921fc70ca6c3548a70b2cb30e3fae4971687258f5c5d2ec60bc318"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/resource-list.png",
+      "path": "assets/images/guide/en/resource-list.png",
+      "sha256": "8f669371fc94b67416c7008214ae9dd710fc60d6700d419b1119ad2e2f337f0b"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/edit-resource.png",
+      "path": "assets/images/guide/en/edit-resource.png",
+      "sha256": "13e90a23b706bebe31ebd219e7c9537f9e685635d841161cd866cbfbcd7b4a58"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/delete-dataset.png",
+      "path": "assets/images/guide/en/delete-dataset.png",
+      "sha256": "85097ccff6c8c907570e9fd2fa42d04ddc16465550d369d37203a0d1fcc94120"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/en/resource-delete.png",
+      "path": "assets/images/guide/en/resource-delete.png",
+      "sha256": "9ca6c15c5ac0b76906a7c540d8228431895d5c0ad0845eb5dd95034084b4489b"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/registry-home-data.png",
+      "path": "assets/images/guide/fr/registry-home-data.png",
+      "sha256": "8311a46dbb01315b9733cbf7c6d1ff37dcd7b908e55386b2235735ba7c495d8c"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/create-dataset-metadata.png",
+      "path": "assets/images/guide/fr/create-dataset-metadata.png",
+      "sha256": "bfd8d9759cc17417232e2063165b12639e7853ebec82b206d3c0e45a98cd5a8d"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/data-unknown.png",
+      "path": "assets/images/guide/fr/data-unknown.png",
+      "sha256": "f99d092bcaa41e3c5140e1879ecd5d175e1f1baa3481cf4d39390c65f91ccb35"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/data-valid.png",
+      "path": "assets/images/guide/fr/data-valid.png",
+      "sha256": "501b949fbe519a54a40c82acc1f5487bfb6c8ff0bd3db73632d17be489ba7523"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/data-valid-report.png",
+      "path": "assets/images/guide/fr/data-valid-report.png",
+      "sha256": "d159f4270c8bd64f6cc253faa1487c48326d293c41634ca09ab45cbdccd2eece"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/data-invalid.png",
+      "path": "assets/images/guide/fr/data-invalid.png",
+      "sha256": "480a2b13dbe644fd3eb9bd795ed3fac7c2f252c29e04c51abdba4d6841ae5b3c"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/data-invalid-report.png",
+      "path": "assets/images/guide/fr/data-invalid-report.png",
+      "sha256": "07fc48289e0277ccc280f65035357785c799d624edc5179f5936c89bd90ffa24"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/related-item.png",
+      "path": "assets/images/guide/fr/related-item.png",
+      "sha256": "e8fd31aa914ea128ac92d37b4371b8f1a4e888d7e832909bc2fb079f3df6f1a9"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/edit-dataset.png",
+      "path": "assets/images/guide/fr/edit-dataset.png",
+      "sha256": "b8e5ce151f5606a109730b6daa5a9ede51e93d8d53eb5a910be7d3eb1a850c1d"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/resource-list.png",
+      "path": "assets/images/guide/fr/resource-list.png",
+      "sha256": "5abfe801e2ea59c6c652bf89cdcb4bf61d2d1eeb8fafb7e1b2b4ff3f88b8003a"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/edit-resource.png",
+      "path": "assets/images/guide/fr/edit-resource.png",
+      "sha256": "bfa2b6ffcf2c0518b5932a179990e1b17d20d6fa16e920fe889422da11702eee"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/delete-dataset.png",
+      "path": "assets/images/guide/fr/delete-dataset.png",
+      "sha256": "f0a27a37f3216662b687dd7cfab0862d0de2fe1caf88db62903a2dac701c3f0d"
+    },
+    {
+      "url": "https://open.canada.ca/sites/default/files/guide/fr/resource-delete.png",
+      "path": "assets/images/guide/fr/resource-delete.png",
+      "sha256": "5bbef6724aabc5cd78d65e742bb18e782feadfa92452837e2116a6b3cfcf41f0"
+    }
+  ]
+}
